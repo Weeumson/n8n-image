@@ -1,8 +1,15 @@
 # Weeumson house n8n
 
-Canonical Docker image and Compose stack for **https://n8n.weeumson.com** on guest **n8n-02** (`debian@192.168.40.20`). Live path on the guest: `/home/debian/n8n-stack/`.
+Canonical clone: **https://github.com/Weeumson/n8n-house.git**
 
-Weeumson staff should use this repository. The personal mirror [Bwilliamson55/n8n-custom-images](https://github.com/Bwilliamson55/n8n-custom-images) is leftover and is not required.
+This is the house n8n image and Compose stack for **https://n8n.weeumson.com** on guest **n8n-02** (`debian@192.168.40.20`). Live path on the guest: `/home/debian/n8n-stack/`.
+
+Weeumson staff should clone this repository. The personal mirror [Bwilliamson55/n8n-custom-images](https://github.com/Bwilliamson55/n8n-custom-images) is leftover and is not required.
+
+```bash
+git clone https://github.com/Weeumson/n8n-house.git
+cd n8n-house
+```
 
 ## Deploy on n8n-02
 
@@ -18,11 +25,11 @@ That rebuilds `local/n8n-custom:2.46.6` and recreates containers that use the im
 
 ```bash
 cp .env.example .env
-# fill dummy secrets in .env
+# replace dummy values in .env (never commit .env)
 docker compose build n8n && docker compose up -d
 ```
 
-Compose interpolates `${}` from `.env`. Public defaults bind to `127.0.0.1`. On n8n-02, set `BIND_HOST=192.168.40.20` (and keep the live encryption key).
+Compose interpolates `${}` from `.env`. Public defaults bind to `127.0.0.1`. On n8n-02, set `BIND_HOST=192.168.40.20` and keep the live encryption key.
 
 ## Image
 
