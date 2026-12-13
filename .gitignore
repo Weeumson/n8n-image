@@ -1,0 +1,11 @@
+.env
+.env.bak*
+.env.*
+!.env.example
+secrets/
+backups/
+*.tgz
+*.bak
+postgres_data/
+.DS_Store
+Thumbs.db

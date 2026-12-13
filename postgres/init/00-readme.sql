@@ -1,0 +1,3 @@
+-- n8n DB is created via POSTGRES_DB (same owner as POSTGRES_USER).
+-- Init scripts here only run on an empty data volume.
+-- Extra app databases on n8n-02 are created post-init on the guest, not in this repo.
