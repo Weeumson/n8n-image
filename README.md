@@ -1,14 +1,14 @@
-# Weeumson house n8n
+# Weeumson n8n image
 
-Canonical clone: **https://github.com/Weeumson/n8n-house.git**
+Canonical clone: **https://github.com/Weeumson/n8n-image.git**
 
 This is the house n8n image and Compose stack for **https://n8n.weeumson.com** on guest **n8n-02** (`debian@192.168.40.20`). Live path on the guest: `/home/debian/n8n-stack/`.
 
 Weeumson staff should clone this repository. The personal mirror [Bwilliamson55/n8n-custom-images](https://github.com/Bwilliamson55/n8n-custom-images) is leftover and is not required.
 
 ```bash
-git clone https://github.com/Weeumson/n8n-house.git
-cd n8n-house
+git clone https://github.com/Weeumson/n8n-image.git
+cd n8n-image
 ```
 
 ## Deploy on n8n-02

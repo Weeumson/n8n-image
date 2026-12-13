@@ -1,5 +1,5 @@
 # House n8n image for https://n8n.weeumson.com (guest n8n-02).
-# Canonical repo: https://github.com/Weeumson/n8n-house
+# Canonical repo: https://github.com/Weeumson/n8n-image
 #
 # Multi-stage: bake community nodes outside /home/node/.n8n (volume-safe).
 # Pattern: N8N_CUSTOM_EXTENSIONS=/opt/n8n-custom-nodes (n8n 2.x official).

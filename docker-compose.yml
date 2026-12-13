@@ -1,5 +1,5 @@
 # House n8n stack for https://n8n.weeumson.com (guest n8n-02).
-# Canonical repo: https://github.com/Weeumson/n8n-house
+# Canonical repo: https://github.com/Weeumson/n8n-image
 #
 # Secrets live in .env (copy from .env.example). Compose interpolates ${} from .env.
 # Do not commit .env, encryption keys, SMTP passwords, or webhook secrets.
